@@ -113,7 +113,11 @@ Project screenshots will be added after final deployment.
 
 ## Live Demo
 
-Deployment link will be added after successful deployment.
+[Visit Live Portfolio Website](https://auspify-personal-portfolio.vercel.app)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/Tanishq7276/Auspify-Personal-Portfolio)
 
 ## Learning Outcomes
 
